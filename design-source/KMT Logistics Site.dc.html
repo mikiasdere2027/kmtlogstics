@@ -280,12 +280,12 @@
   </footer>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;phone&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;(555) 014-2200&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;},&quot;email&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;dispatch@kmtlogistics.com&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;phone&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;(346) 586-1298&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;},&quot;email&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;dispatch@kmtlogistics.com&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;}}">
 class Component extends DCLogic {
   state = { equip: "Dry van", confirmation: "" };
 
   renderVals() {
-    const phone = this.props.phone ?? "(555) 014-2200";
+    const phone = this.props.phone ?? "(346) 586-1298";
     const email = this.props.email ?? "dispatch@kmtlogistics.com";
     const equipList = ["Dry van", "Reefer", "Flatbed", "Expedited", "Dedicated"];
     const base = "font-family:var(--font-sans); font-size:13px; font-weight:600; padding:9px 14px; border-radius:9999px; cursor:pointer; white-space:nowrap; flex:0 0 auto; transition:all 150ms cubic-bezier(0.2,0.8,0.2,1);";

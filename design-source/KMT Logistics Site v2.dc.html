@@ -369,7 +369,7 @@
   </footer>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;accentPalette&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Safety orange&quot;,&quot;Signal red&quot;,&quot;Hi-vis amber&quot;],&quot;default&quot;:&quot;Safety orange&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Brand&quot;},&quot;showLoadTicket&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Hero&quot;},&quot;phone&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;(555) 014-2200&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;},&quot;email&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;dispatch@kmtlogistics.com&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;accentPalette&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Safety orange&quot;,&quot;Signal red&quot;,&quot;Hi-vis amber&quot;],&quot;default&quot;:&quot;Safety orange&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Brand&quot;},&quot;showLoadTicket&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Hero&quot;},&quot;phone&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;(346) 586-1298&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;},&quot;email&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;dispatch@kmtlogistics.com&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;}}">
 class Component extends DCLogic {
   state = { interest: "Ship freight", confirmation: "", vw: typeof window !== "undefined" ? window.innerWidth : 1440 };
   onResize = () => this.setState({ vw: window.innerWidth });
@@ -394,7 +394,7 @@ class Component extends DCLogic {
   componentDidUpdate() { this.applyAccent(); }
 
   renderVals() {
-    const phone = this.props.phone ?? "(555) 014-2200";
+    const phone = this.props.phone ?? "(346) 586-1298";
     const email = this.props.email ?? "dispatch@kmtlogistics.com";
     return {
       phone,

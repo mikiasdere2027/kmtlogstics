@@ -9,7 +9,7 @@ const LINE = "#E2E8F3";
 const FONT = "'Plus Jakarta Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
 
 // Contact details shown in the visitor's confirmation email
-const DISPATCH_PHONE = "(555) 014-2200"; // placeholder: replace with KMT's real 24/7 number
+const DISPATCH_PHONE = "(346) 586-1298";
 const DISPATCH_EMAIL = "dispatch@kmtlogisticsllc.com";
 
 function esc(value) {

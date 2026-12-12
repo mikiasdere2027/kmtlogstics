@@ -46,8 +46,8 @@ Vercel → project → **Analytics** → Enable. Until then the script just does
 
 ## Before going live
 
-1. **Contact details:** replace the placeholder phone `(555) 014-2200` / `tel:5550142200`,
-   `info@kmtlogisticsllc.com` in `public/index.html`.
+1. **Contact details:** verify the phone `(346) 586-1298` / `tel:3465861298` and
+   `info@kmtlogisticsllc.com` in `public/index.html` before going live.
 2. **Contact form:** the form posts to `/api/contact`, which sends a branded email through
    Resend (free: 3,000 emails/month). Hosting must be Vercel (the function doesn't run on Netlify
    or GitHub Pages). In Vercel → Project → Settings → Environment Variables, add:
