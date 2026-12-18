@@ -7,4 +7,7 @@
   <url><loc>https://www.kmtlogisticsllc.com/lease-to-own</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.kmtlogisticsllc.com/mc-startup</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.kmtlogisticsllc.com/cost-per-mile</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.kmtlogisticsllc.com/sms</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://www.kmtlogisticsllc.com/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.kmtlogisticsllc.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

@@ -1266,3 +1266,34 @@ html.intro-logo-hidden .site-header .logo__img { opacity: 0; }
   .cpm-promo { grid-template-columns: auto 1fr; }
   .cpm-promo__cta { grid-column: 1 / -1; }
 }
+
+/* SMS opt-in (Text alerts) page */
+.sms { padding: 8px 21px 88px; }
+.sms__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.sms-card { background: #fff; border: 1px solid var(--k-line); border-radius: 21px; padding: 30px 28px; box-shadow: 0 18px 40px -32px rgba(10,22,48,0.4); }
+.sms-card--invite { background: var(--k-navy-900); border-color: var(--k-navy-900); color: #fff; }
+.sms-card--invite .eyebrow { color: var(--k-accent); }
+.sms-card--invite a:not(.btn) { color: var(--k-accent); }
+.sms-card__title { margin: 12px 0 10px; font-size: clamp(26px, 3.4vw, 34px); font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
+.sms-card--invite p { color: #C9D3E8; font-size: 15px; line-height: 1.6; }
+.sms-key { display: inline-block; padding: 0 10px; border-radius: 8px; background: var(--k-accent); color: var(--k-on-accent); }
+.sms-disclosure { margin-top: 16px; padding: 14px 16px; border-radius: 12px; background: rgba(255,255,255,0.08); font-size: 13px !important; }
+.sms-note { margin: 14px 0 22px; font-size: 13px !important; }
+.sms-flow { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.sms-flow__msg { max-width: 88%; padding: 12px 15px; border-radius: 16px 16px 16px 4px; background: #EEF2FA; color: var(--k-navy-900); }
+.sms-flow__msg--you { align-self: flex-end; border-radius: 16px 16px 4px 16px; background: var(--k-blue-600); color: #fff; }
+.sms-flow__msg p { margin: 4px 0 0; font-size: 14px; line-height: 1.5; }
+.sms-flow__who { font-size: 10px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.7; }
+.sms-help { margin-top: 32px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-top: 28px; border-top: 1px solid var(--k-steel-200); }
+.sms-help h3 { font-size: 16px; font-weight: 800; color: var(--k-navy-900); margin: 0 0 6px; }
+.sms-help p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--k-ink-600); }
+@media (max-width: 860px) { .sms__grid, .sms-help { grid-template-columns: 1fr; } }
+
+/* Terms / Privacy */
+.legal { padding: 8px 21px 88px; }
+.legal__body { max-width: 72ch; }
+.legal__body h2 { margin: 32px 0 10px; font-size: 22px; font-weight: 800; color: var(--k-navy-900); }
+.legal__body p { margin: 0 0 12px; font-size: 15px; line-height: 1.7; color: var(--k-ink-600); }
+.site-footer__links { margin-left: 10px; }
+.site-footer__links a { color: #A9B5CE; }
+.site-footer__links a:hover { color: #fff; }
