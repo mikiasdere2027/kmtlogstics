@@ -1287,6 +1287,11 @@ html.intro-logo-hidden .site-header .logo__img { opacity: 0; }
 .sms-help { margin-top: 32px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-top: 28px; border-top: 1px solid var(--k-steel-200); }
 .sms-help h3 { font-size: 16px; font-weight: 800; color: var(--k-navy-900); margin: 0 0 6px; }
 .sms-help p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--k-ink-600); }
+.sms-card__title--dark { color: var(--k-navy-900); font-size: clamp(22px, 2.6vw, 28px); }
+.sms-lede { margin: 0; font-size: 15px; line-height: 1.6; color: var(--k-ink-600); }
+.sms-flow__step { margin-top: 6px; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--k-blue-600); }
+.sms-flow__step:first-child { margin-top: 0; }
+.sms-record { margin: 20px 0 0; padding: 14px 16px; border-radius: 12px; background: var(--k-blue-50); font-size: 13px; line-height: 1.55; color: var(--k-ink-600); }
 @media (max-width: 860px) { .sms__grid, .sms-help { grid-template-columns: 1fr; } }
 
 /* Terms / Privacy */
